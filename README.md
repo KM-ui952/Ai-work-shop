@@ -1,9 +1,8 @@
 # Ai-work-shop
- **# Project Title**
-- **## Summary**
-- **## Background**
-- **## Data and AI Techniques**
-- **## How Is It Used**
-- **## Challenges**
-- **## What Next**
-- **## Acknowledgments**
+ **# Project Title**## Summary**
+ **## Background**
+ **## Data and AI Techniques**
+ **## How Is It Used**
+ **## Challenges**
+ **## What Next**
+ **## Acknowledgments**
